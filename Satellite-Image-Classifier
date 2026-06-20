@@ -1,1 +1,18 @@
-
+├── model/
+│   └── keras_model.h5
+│   └── labels.txt
+│
+├── dataset/
+│   └── EuroSAT_sample/   (optional small test set)
+│
+├── scripts/
+│   ├── predict_single.py
+│   ├── evaluate_model.py
+│
+├── results/
+│   ├── confusion_matrix.png
+│   ├── classification_report.txt
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
